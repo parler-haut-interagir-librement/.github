@@ -44,7 +44,7 @@ The game and gamification packages — dice, generators, points, badges, quests 
 Shops, conventions, clubs, publishers and online communities keep needing the same bricks: a catalogue and a cash
 register, a calendar, a forum, a newsletter, a privacy policy that is actually applied. We would rather write each
 brick once, carefully, in the open, than glue the same parts together on every site. And we would rather tell you
-plainly how far along each brick is: **today, 363 packages are released; the others are in incubation,
+plainly how far along each brick is: **today, 371 packages are released; the others are in incubation,
 and they follow by small daily groups.**
 
 ## Principles
@@ -137,7 +137,7 @@ Shadcn kit: keep Tailwind if you like it.
 
 ✅ **released** · 🧪 **in incubation**
 
-**457 packages:** 363 released, 94 in incubation. The released packages are developed in the public monorepo
+**461 packages:** 371 released, 90 in incubation. The released packages are developed in the public monorepo
 [`phil`](https://github.com/parler-haut-interagir-librement/phil), each split into its own read-only repository and
 published on Packagist; `phil/enums` continues [`ph-il/enums`](https://packagist.org/packages/ph-il/enums). **The
 showcase continues by small daily groups** of two to four packages, dependencies first.
@@ -202,7 +202,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Content &amp; text</b> — ✅ 41 · 🧪 12</summary>
+<summary><b>Content &amp; text</b> — ✅ 42 · 🧪 11</summary>
 
 - [`phil/content-bundle`](https://github.com/parler-haut-interagir-librement/content-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/content-bundle)) — Pages and articles stored by locale, stage and version, published from draft to live
 - [`phil/ujo`](https://github.com/parler-haut-interagir-librement/ujo) · ✅ released ([Packagist](https://packagist.org/packages/phil/ujo)) — UJO (Universal JSON Output) documents read strictly, checked block by block, rendered as safe HTML
@@ -245,6 +245,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/suggested-edits`](https://github.com/parler-haut-interagir-librement/suggested-edits) · ✅ released ([Packagist](https://packagist.org/packages/phil/suggested-edits)) — Suggested edits to a message or to a whole piece of content
 - [`phil/form-logic`](https://github.com/parler-haut-interagir-librement/form-logic) · ✅ released ([Packagist](https://packagist.org/packages/phil/form-logic)) — Conditional form logic evaluated the same way in PHP and Stimulus, the server as judge
 - [`phil/profile-editorial`](https://github.com/parler-haut-interagir-librement/profile-editorial) · ✅ released ([Packagist](https://packagist.org/packages/phil/profile-editorial)) — One require for the packages that publish editorial content: safe markup, citations, notes and schema.org data
+- [`phil/content-transfer-bundle`](https://github.com/parler-haut-interagir-librement/content-transfer-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/content-transfer-bundle)) — Move content between Symfony sites: packages pulled from another site's API safely, kept in Doctrine until imported, and an identity map that updates instead of copying
 - `phil/credits` · 🧪 in incubation — The credits page of a work: contributors, roles, order
 - `phil/content-templates` · 🧪 in incubation — Templates for new content
 - `phil/content-queries` · 🧪 in incubation — Content lists defined by a query in the administration
@@ -255,7 +256,6 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - `phil/share-links` · 🧪 in incubation — Named private links to unpublished content, with visit counts and revocation
 - `phil/share-links-bundle` · 🧪 in incubation — Share links in Symfony: routes, sandboxed preview, revocation
 - `phil/live-preview-bundle` · 🧪 in incubation — Live preview on several targets and device sizes, morphed in place by Turbo
-- `phil/content-transfer-bundle` · 🧪 in incubation — Move content between Symfony sites: packages pulled from another site's API safely, kept in Doctrine until imported, and an identity map that updates instead of copying
 - `phil/curated-lists-bundle` · 🧪 in incubation — phil/curated-lists in Symfony: curated lists and their entries kept in your database through Doctrine DBAL, contributions opened by trust level, erased with the account
 
 </details>
@@ -274,7 +274,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Media, documents &amp; print</b> — ✅ 28 · 🧪 6</summary>
+<summary><b>Media, documents &amp; print</b> — ✅ 29 · 🧪 5</summary>
 
 - [`phil/media-bundle`](https://github.com/parler-haut-interagir-librement/media-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/media-bundle)) — Uploaded files and images, described, versioned and served at signed URLs
 - [`phil/document-import`](https://github.com/parler-haut-interagir-librement/document-import) · ✅ released ([Packagist](https://packagist.org/packages/phil/document-import)) — Word-processing documents, Markdown and HTML turned into UJO (Universal JSON Output), with a report of what did not fit
@@ -292,6 +292,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/qr-code-bundle`](https://github.com/parler-haut-interagir-librement/qr-code-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/qr-code-bundle)) — QR codes in Twig, routes and typed contents (URL, vCard, Wi-Fi, iCalendar)
 - [`phil/gallery-bundle`](https://github.com/parler-haut-interagir-librement/gallery-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/gallery-bundle)) — Photo galleries by album and by event
 - [`phil/video-bundle`](https://github.com/parler-haut-interagir-librement/video-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/video-bundle)) — Hosted or linked videos, subtitles and chapters
+- [`phil/live-stream-bundle`](https://github.com/parler-haut-interagir-librement/live-stream-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/live-stream-bundle)) — Live streams announced, embedded and archived
 - [`phil/transcription`](https://github.com/parler-haut-interagir-librement/transcription) · ✅ released ([Packagist](https://packagist.org/packages/phil/transcription)) — Audio and video transcription behind a port
 - [`phil/avatar`](https://github.com/parler-haut-interagir-librement/avatar) · ✅ released ([Packagist](https://packagist.org/packages/phil/avatar)) — Generated avatars
 - [`phil/document-preview`](https://github.com/parler-haut-interagir-librement/document-preview) · ✅ released ([Packagist](https://packagist.org/packages/phil/document-preview)) — Document previews
@@ -305,7 +306,6 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/braille-export-liblouis`](https://github.com/parler-haut-interagir-librement/braille-export-liblouis) · ✅ released ([Packagist](https://packagist.org/packages/phil/braille-export-liblouis)) — The braille export adapter that calls liblouis
 - [`phil/slides`](https://github.com/parler-haut-interagir-librement/slides) · ✅ released ([Packagist](https://packagist.org/packages/phil/slides)) — Slides read from a UJO document, with presenter mode, notes, timer and PDF export
 - `phil/podcast-bundle` · 🧪 in incubation — Podcasts: episodes, Podcasting 2.0 feeds, chapters, transcripts
-- `phil/live-stream-bundle` · 🧪 in incubation — Live streams announced, embedded and archived
 - `phil/image-editor` · 🧪 in incubation — An image editor: crop, rotate, filters, annotations
 - `phil/demo-videos` · 🧪 in incubation — Demo videos of a product or package
 - `phil/music-bundle` · 🧪 in incubation — An artist's or band's music: albums, tracks, sales and listening without purchase
@@ -344,7 +344,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Identity, access &amp; security</b> — ✅ 30 · 🧪 2</summary>
+<summary><b>Identity, access &amp; security</b> — ✅ 31 · 🧪 3</summary>
 
 - [`phil/user-secrets-bundle`](https://github.com/parler-haut-interagir-librement/user-secrets-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/user-secrets-bundle)) — Keys people lend your application, sealed and theirs alone
 - [`phil/bot-detection-bundle`](https://github.com/parler-haut-interagir-librement/bot-detection-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/bot-detection-bundle)) — Tell a robot from a human in the browser, without a CAPTCHA
@@ -370,6 +370,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/resource-permissions`](https://github.com/parler-haut-interagir-librement/resource-permissions) · ✅ released ([Packagist](https://packagist.org/packages/phil/resource-permissions)) — Per-resource permissions inherited down a tree, the most specific one winning
 - [`phil/access-codes`](https://github.com/parler-haut-interagir-librement/access-codes) · ✅ released ([Packagist](https://packagist.org/packages/phil/access-codes)) — Single-use codes in named batches, with a redemption page and codes stored hashed
 - [`phil/access-links`](https://github.com/parler-haut-interagir-librement/access-links) · ✅ released ([Packagist](https://packagist.org/packages/phil/access-links)) — Invitations by personal link: token, validity, reminders, editable reply
+- [`phil/delegated-accounts`](https://github.com/parler-haut-interagir-librement/delegated-accounts) · ✅ released ([Packagist](https://packagist.org/packages/phil/delegated-accounts)) — A parent manages the accounts of their minor children, with age checks
 - [`phil/incident-mode-bundle`](https://github.com/parler-haut-interagir-librement/incident-mode-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/incident-mode-bundle)) — Pause sign-ups, invitations or forms during an attack, with an honest public notice and lifting at the end
 - [`phil/profile-secure-input`](https://github.com/parler-haut-interagir-librement/profile-secure-input) · ✅ released ([Packagist](https://packagist.org/packages/phil/profile-secure-input)) — One require for the packages that guard what users send: addresses, outgoing fetches, rates, spam and uploads
 - [`phil/cors-bundle`](https://github.com/parler-haut-interagir-librement/cors-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/cors-bundle)) — Let browsers call your API from the origins you allow: per-path CORS rules, preflight answered early, no wildcard with credentials
@@ -377,12 +378,13 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/webauthn-fixtures`](https://github.com/parler-haut-interagir-librement/webauthn-fixtures) · ✅ released ([Packagist](https://packagist.org/packages/phil/webauthn-fixtures)) — Software authenticators and CBOR writers for testing passkey code: ES256, RS256 and EdDSA keys, registrations, sign-ins and tampered answers
 - [`phil/webauthn`](https://github.com/parler-haut-interagir-librement/webauthn) · ✅ released ([Packagist](https://packagist.org/packages/phil/webauthn)) — Passkey checks without a WebAuthn framework: ES256, RS256 and EdDSA keys, bounded CBOR, signatures and counters
 - `phil/fraud-signals` · 🧪 in incubation — Fraud signals on orders and sign-ups
-- `phil/delegated-accounts` · 🧪 in incubation — A parent manages the accounts of their minor children, with age checks
+- `phil/verification-marks-bundle` · 🧪 in incubation — Verification marks in Symfony: sites and domains proven through safe HTTP and DNS, rechecked on schedule
+- `phil/fraud-signals-bundle` · 🧪 in incubation — phil/fraud-signals in Symfony: signals and policy from configuration, counters shared by the workers, IP and email domain lists downloaded by a command
 
 </details>
 
 <details>
-<summary><b>Privacy, accessibility &amp; compliance</b> — ✅ 16 · 🧪 4</summary>
+<summary><b>Privacy, accessibility &amp; compliance</b> — ✅ 18 · 🧪 2</summary>
 
 - [`phil/privacy-bundle`](https://github.com/parler-haut-interagir-librement/privacy-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/privacy-bundle)) — Declare personal fields, redact logs, answer access and erasure requests (Loi 25, GDPR)
 - [`phil/analytics-bundle`](https://github.com/parler-haut-interagir-librement/analytics-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/analytics-bundle)) — Visits counted in daily aggregates, never tied to a person
@@ -392,7 +394,9 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/terms-bundle`](https://github.com/parler-haut-interagir-librement/terms-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/terms-bundle)) — Versioned terms of use and their acceptance
 - [`phil/accessibility-check`](https://github.com/parler-haut-interagir-librement/accessibility-check) · ✅ released ([Packagist](https://packagist.org/packages/phil/accessibility-check)) — Accessibility checks at publication: alt texts, heading order, contrast
 - [`phil/accessibility-statement`](https://github.com/parler-haut-interagir-librement/accessibility-statement) · ✅ released ([Packagist](https://packagist.org/packages/phil/accessibility-statement)) — Versioned accessibility statements: conformance claimed, unmet criteria, alternatives and the feedback contact
+- [`phil/accessibility-info`](https://github.com/parler-haut-interagir-librement/accessibility-info) · ✅ released ([Packagist](https://packagist.org/packages/phil/accessibility-info)) — Accessibility information for a venue or event
 - [`phil/easy-read`](https://github.com/parler-haut-interagir-librement/easy-read) · ✅ released ([Packagist](https://packagist.org/packages/phil/easy-read)) — Easy-read versions of content, and their checks
+- [`phil/heatmaps`](https://github.com/parler-haut-interagir-librement/heatmaps) · ✅ released ([Packagist](https://packagist.org/packages/phil/heatmaps)) — Aggregated heatmaps, with no identifier
 - [`phil/accessibility-statement-bundle`](https://github.com/parler-haut-interagir-librement/accessibility-statement-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/accessibility-statement-bundle)) — A versioned accessibility statement page in English and French, with a footer link
 - [`phil/legal-notices-bundle`](https://github.com/parler-haut-interagir-librement/legal-notices-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/legal-notices-bundle)) — Legal notice and privacy policy pages, per locale, with every version at its own address
 - [`phil/indexing-consent`](https://github.com/parler-haut-interagir-librement/indexing-consent) · ✅ released ([Packagist](https://packagist.org/packages/phil/indexing-consent)) — A public record's reach decided by the person it is about: listed, unindexed or unlisted
@@ -400,16 +404,15 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/account-lifecycle`](https://github.com/parler-haut-interagir-librement/account-lifecycle) · ✅ released ([Packagist](https://packagist.org/packages/phil/account-lifecycle)) — Inactive accounts warned, deactivated, then deleted or anonymized
 - [`phil/audit-viewer`](https://github.com/parler-haut-interagir-librement/audit-viewer) · ✅ released ([Packagist](https://packagist.org/packages/phil/audit-viewer)) — The audit log of phil/audit-bundle, read in an EasyAdmin back office
 - [`phil/easy-read-bundle`](https://github.com/parler-haut-interagir-librement/easy-read-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/easy-read-bundle)) — phil/easy-read in Symfony: versions kept in Doctrine, forms to write and review them, and the validated version shown beside its source in Twig
-- `phil/accessibility-info` · 🧪 in incubation — Accessibility information for a venue or event
 - `phil/age-gate` · 🧪 in incubation — Declarative age checks for content or listings
-- `phil/heatmaps` · 🧪 in incubation — Aggregated heatmaps, with no identifier
 - `phil/age-gate-bundle` · 🧪 in incubation — Open content by its minimum age in Symfony: a neutral form that asks for an age bracket, the answer kept in the session for the visit, a voter for is_granted()
 
 </details>
 
 <details>
-<summary><b>Community</b> — ✅ 35 · 🧪 16</summary>
+<summary><b>Community</b> — ✅ 36 · 🧪 15</summary>
 
+- [`phil/chat-community`](https://github.com/parler-haut-interagir-librement/chat-community) · ✅ released ([Packagist](https://packagist.org/packages/phil/chat-community)) — Link a community to a chat service: linked roles, mirrored events, announcements
 - [`phil/forum-bundle`](https://github.com/parler-haut-interagir-librement/forum-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/forum-bundle)) — Forums by section, with chat, reporting and per-section moderation
 - [`phil/moderation-bundle`](https://github.com/parler-haut-interagir-librement/moderation-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/moderation-bundle)) — One report queue for forums, comments, reactions, listings and messages
 - [`phil/reactions-bundle`](https://github.com/parler-haut-interagir-librement/reactions-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/reactions-bundle)) — Reactions to content, one per member, list chosen per site
@@ -431,9 +434,9 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/listings`](https://github.com/parler-haut-interagir-librement/listings) · ✅ released ([Packagist](https://packagist.org/packages/phil/listings)) — The listings core: criteria, expiry, replies, moderation
 - [`phil/matchmaking-bundle`](https://github.com/parler-haut-interagir-librement/matchmaking-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/matchmaking-bundle)) — Find partners: criteria, approximate place or online, safety first
 - [`phil/tasks-bundle`](https://github.com/parler-haut-interagir-librement/tasks-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/tasks-bundle)) — Team tasks and kanban boards
+- [`phil/collab-whiteboard`](https://github.com/parler-haut-interagir-librement/collab-whiteboard) · ✅ released ([Packagist](https://packagist.org/packages/phil/collab-whiteboard)) — A shared real-time whiteboard
 - [`phil/mind-map`](https://github.com/parler-haut-interagir-librement/mind-map) · ✅ released ([Packagist](https://packagist.org/packages/phil/mind-map)) — A shared mind map
 - [`phil/secret-santa`](https://github.com/parler-haut-interagir-librement/secret-santa) · ✅ released ([Packagist](https://packagist.org/packages/phil/secret-santa)) — Gift exchanges drawn at random
-- [`phil/expense-split`](https://github.com/parler-haut-interagir-librement/expense-split) · ✅ released ([Packagist](https://packagist.org/packages/phil/expense-split)) — Split a group's expenses
 - [`phil/spaces`](https://github.com/parler-haut-interagir-librement/spaces) · ✅ released ([Packagist](https://packagist.org/packages/phil/spaces)) — A registry of the modules a group or an organization switches on
 - [`phil/ranking`](https://github.com/parler-haut-interagir-librement/ranking) · ✅ released ([Packagist](https://packagist.org/packages/phil/ranking)) — Popular, active, controversial and best-of sorts, shared by forum, ideas and Q&A
 - [`phil/reputation`](https://github.com/parler-haut-interagir-librement/reputation) · ✅ released ([Packagist](https://packagist.org/packages/phil/reputation)) — Reputation from peer votes, with a daily cap and no downvotes
@@ -448,7 +451,6 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - `phil/classifieds-bundle` · 🧪 in incubation — Classified ads between members, without payment
 - `phil/job-board-bundle` · 🧪 in incubation — A community's job and contract offers
 - `phil/roadmap-bundle` · 🧪 in incubation — A public roadmap and its votes
-- `phil/collab-whiteboard` · 🧪 in incubation — A shared real-time whiteboard
 - `phil/family-tree` · 🧪 in incubation — A family tree
 - `phil/ownership-transfer` · 🧪 in incubation — Transfer ownership of content or a group to another member
 - `phil/membership-bundle` · 🧪 in incubation — Membership of an organisation: dues, member card, renewal
@@ -509,7 +511,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Events, calendar &amp; booking</b> — ✅ 22 · 🧪 15</summary>
+<summary><b>Events, calendar &amp; booking</b> — ✅ 23 · 🧪 14</summary>
 
 - [`phil/calendar-bundle`](https://github.com/parler-haut-interagir-librement/calendar-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/calendar-bundle)) — Events, repeating or not, as a month, week, day, list or posters
 - [`phil/reservation`](https://github.com/parler-haut-interagir-librement/reservation) · ✅ released ([Packagist](https://packagist.org/packages/phil/reservation)) — The booking core: resources, slots, rules, conflicts and reminders
@@ -523,6 +525,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/meal-planning`](https://github.com/parler-haut-interagir-librement/meal-planning) · ✅ released ([Packagist](https://packagist.org/packages/phil/meal-planning)) — Event meals: menus, allergies, quantities
 - [`phil/event-weather`](https://github.com/parler-haut-interagir-librement/event-weather) · ✅ released ([Packagist](https://packagist.org/packages/phil/event-weather)) — Forecast weather for an outdoor event
 - [`phil/participant-safety-info`](https://github.com/parler-haut-interagir-librement/participant-safety-info) · ✅ released ([Packagist](https://packagist.org/packages/phil/participant-safety-info)) — Participants' safety information, encrypted, read by organisers only
+- [`phil/press-accreditation`](https://github.com/parler-haut-interagir-librement/press-accreditation) · ✅ released ([Packagist](https://packagist.org/packages/phil/press-accreditation)) — Media accreditation for an event
 - [`phil/digital-signage`](https://github.com/parler-haut-interagir-librement/digital-signage) · ✅ released ([Packagist](https://packagist.org/packages/phil/digital-signage)) — Digital signage: schedules and announcements on screens
 - [`phil/virtual-queue`](https://github.com/parler-haut-interagir-librement/virtual-queue) · ✅ released ([Packagist](https://packagist.org/packages/phil/virtual-queue)) — A virtual queue for a booth or an activity
 - [`phil/qr-menu`](https://github.com/parler-haut-interagir-librement/qr-menu) · ✅ released ([Packagist](https://packagist.org/packages/phil/qr-menu)) — A menu read from a QR code
@@ -539,7 +542,6 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - `phil/carpool-bundle` · 🧪 in incubation — Carpooling to an event
 - `phil/lodging-bundle` · 🧪 in incubation — Event lodging: rooms, beds, assignments
 - `phil/equipment-rental` · 🧪 in incubation — Equipment rental on the reservation core
-- `phil/press-accreditation` · 🧪 in incubation — Media accreditation for an event
 - `phil/lost-and-found` · 🧪 in incubation — An event's lost and found
 - `phil/schedule-app` · 🧪 in incubation — An event programme as an installable offline app with a personal schedule
 - `phil/calendar-activitypub` · 🧪 in incubation — Calendar events federated through ActivityPub
@@ -552,8 +554,9 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Commerce</b> — ✅ 38 · 🧪 13</summary>
+<summary><b>Commerce</b> — ✅ 39 · 🧪 15</summary>
 
+- [`phil/expense-split`](https://github.com/parler-haut-interagir-librement/expense-split) · ✅ released ([Packagist](https://packagist.org/packages/phil/expense-split)) — Split a group's expenses
 - [`phil/money`](https://github.com/parler-haut-interagir-librement/money) · ✅ released ([Packagist](https://packagist.org/packages/phil/money)) — Amounts of money as exact integers in a known currency, with no float anywhere
 - [`phil/money-bundle`](https://github.com/parler-haut-interagir-librement/money-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/money-bundle)) — Money in Symfony forms, validation, Twig and Doctrine, without floats
 - [`phil/tax`](https://github.com/parler-haut-interagir-librement/tax) · ✅ released ([Packagist](https://packagist.org/packages/phil/tax)) — Several taxes on one sale, itemised to the cent
@@ -605,6 +608,8 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - `phil/commerce-storefront-bundle` · 🧪 in incubation — A shop's pages ready to use: product list and page, cart, checkout and customer orders
 - `phil/commerce-carrier-canada-post` · 🧪 in incubation — Canada Post rates, labels, refunds, voids and tracking for the shop's logistics
 - `phil/digital-downloads-bundle` · 🧪 in incubation — phil/digital-downloads in Symfony: purchases granted when paid, revoked when refunded
+- `phil/commerce-carrier-chit-chats` · 🧪 in incubation — Chit Chats rates, labels and refunds for the shop's logistics
+- `phil/commerce-carrier-shiptime` · 🧪 in incubation — Rates, labels, pickups, customs and tracking through ShipTime, with any of its carriers, for the shop's logistics
 
 </details>
 
@@ -659,10 +664,9 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>Integrations &amp; AI</b> — ✅ 2 · 🧪 5</summary>
+<summary><b>Integrations &amp; AI</b> — ✅ 1 · 🧪 5</summary>
 
 - [`phil/ai-bundle`](https://github.com/parler-haut-interagir-librement/ai-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/ai-bundle)) — Language-model tasks that propose and never impose, counted to the token, forgetful of every word
-- [`phil/chat-community`](https://github.com/parler-haut-interagir-librement/chat-community) · ✅ released ([Packagist](https://packagist.org/packages/phil/chat-community)) — Link a community to a chat service: linked roles, mirrored events, announcements
 - `phil/mcp-bundle` · 🧪 in incubation — An MCP server on Symfony AI, within the user's rights, audited
 - `phil/slack-interactions-bundle` · 🧪 in incubation — Signed Slack commands and interactions
 - `phil/notion` · 🧪 in incubation — Read and write Notion databases, text converted to UJO (Universal JSON Output)
@@ -672,7 +676,7 @@ showcase continues by small daily groups** of two to four packages, dependencies
 </details>
 
 <details>
-<summary><b>UX &amp; interface</b> — ✅ 11 · 🧪 6</summary>
+<summary><b>UX &amp; interface</b> — ✅ 12 · 🧪 5</summary>
 
 - [`phil/ux-bundle`](https://github.com/parler-haut-interagir-librement/ux-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/ux-bundle)) — PHIL UX in a Symfony application: the PHIL UX form theme on every form, and the phil-ux stylesheet in AssetMapper
 - [`phil/ux-css`](https://github.com/parler-haut-interagir-librement/ux-css) · ✅ released ([Packagist](https://packagist.org/packages/phil/ux-css)) — phil-ux, the CSS framework: OKLCH tokens, light and dark themes, classless elements, layout utilities
@@ -684,11 +688,11 @@ showcase continues by small daily groups** of two to four packages, dependencies
 - [`phil/data-table-bundle`](https://github.com/parler-haut-interagir-librement/data-table-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/data-table-bundle)) — Live Component tables: sorting, filters, inline editing, stacked on mobile
 - [`phil/forms-autosave`](https://github.com/parler-haut-interagir-librement/forms-autosave) · ✅ released ([Packagist](https://packagist.org/packages/phil/forms-autosave)) — Form input saved as you go
 - [`phil/pwa-bundle`](https://github.com/parler-haut-interagir-librement/pwa-bundle) · ✅ released ([Packagist](https://packagist.org/packages/phil/pwa-bundle)) — Installable, offline-readable sites without Workbox: manifest, service worker, offline page
+- [`phil/landing-pages`](https://github.com/parler-haut-interagir-librement/landing-pages) · ✅ released ([Packagist](https://packagist.org/packages/phil/landing-pages)) — Landing pages composed in the administration
 - [`phil/announcement-bar`](https://github.com/parler-haut-interagir-librement/announcement-bar) · ✅ released ([Packagist](https://packagist.org/packages/phil/announcement-bar)) — A site announcement bar
 - `phil/forms-signature` · 🧪 in incubation — A handwritten or electronic signature field
 - `phil/theme-builder` · 🧪 in incubation — Build a theme from PHIL UX tokens
 - `phil/page-builder` · 🧪 in incubation — Pages composed of blocks, without code
-- `phil/landing-pages` · 🧪 in incubation — Landing pages composed in the administration
 - `phil/menu-builder-ui` · 🧪 in incubation — Edit menus with the mouse
 - `phil/ux-translate` · 🧪 in incubation — The browser's Translator API in Stimulus and Twig, on demand, never sent to a service
 
@@ -745,7 +749,7 @@ Les paquets de jeu et de ludification — dés, générateurs, points, badges, q
 Boutiques, conventions, clubs, éditeurs et communautés en ligne ont sans cesse besoin des mêmes briques : un
 catalogue et une caisse, un calendrier, un forum, une infolettre, une politique de confidentialité vraiment
 appliquée. Nous préférons écrire chaque brique une fois, avec soin et à découvert, plutôt que recoller les mêmes
-morceaux sur chaque site. Et nous préférons vous dire franchement où en est chacune : **aujourd'hui, 363 paquets
+morceaux sur chaque site. Et nous préférons vous dire franchement où en est chacune : **aujourd'hui, 371 paquets
 sont publiés ; les autres sont en incubation et suivent par petits groupes quotidiens.**
 
 ### Principes
@@ -834,7 +838,7 @@ le kit Shadcn : gardez Tailwind si vous l'aimez.
 
 ✅ **publié** · 🧪 **en incubation**
 
-**457 paquets :** 363 publiés, 94 en incubation. Les paquets publiés sont développés dans le monodépôt
+**461 paquets :** 371 publiés, 90 en incubation. Les paquets publiés sont développés dans le monodépôt
 public [`phil`](https://github.com/parler-haut-interagir-librement/phil), scindés chacun dans son propre dépôt en
 lecture seule et publiés sur Packagist ; `phil/enums` poursuit
 [`ph-il/enums`](https://packagist.org/packages/ph-il/enums). **La vitrine se poursuit par petits groupes
@@ -900,7 +904,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Contenu et texte</b> — ✅ 41 · 🧪 12</summary>
+<summary><b>Contenu et texte</b> — ✅ 42 · 🧪 11</summary>
 
 - [`phil/content-bundle`](https://github.com/parler-haut-interagir-librement/content-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/content-bundle)) — Pages et articles gardés par langue, étape et version, publiés du brouillon à la mise en ligne
 - [`phil/ujo`](https://github.com/parler-haut-interagir-librement/ujo) · ✅ publié ([Packagist](https://packagist.org/packages/phil/ujo)) — Des documents UJO (Universal JSON Output) lus strictement, vérifiés bloc par bloc, rendus en HTML sûr
@@ -943,6 +947,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/suggested-edits`](https://github.com/parler-haut-interagir-librement/suggested-edits) · ✅ publié ([Packagist](https://packagist.org/packages/phil/suggested-edits)) — Des modifications suggérées à un message ou à tout un contenu
 - [`phil/form-logic`](https://github.com/parler-haut-interagir-librement/form-logic) · ✅ publié ([Packagist](https://packagist.org/packages/phil/form-logic)) — La logique conditionnelle des formulaires, évaluée de la même façon en PHP et en Stimulus, le serveur faisant foi
 - [`phil/profile-editorial`](https://github.com/parler-haut-interagir-librement/profile-editorial) · ✅ publié ([Packagist](https://packagist.org/packages/phil/profile-editorial)) — Un seul require pour les paquets qui publient du contenu éditorial : balisage sûr, citations, notes et données schema.org
+- [`phil/content-transfer-bundle`](https://github.com/parler-haut-interagir-librement/content-transfer-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/content-transfer-bundle)) — Déplacer du contenu entre sites Symfony : des paquets tirés sans risque de l'API d'un autre site, gardés dans Doctrine jusqu'à leur import, et une table des correspondances qui met à jour au lieu de copier
 - `phil/credits` · 🧪 en incubation — La page des crédits d'une œuvre : contributeurs, rôles, ordre
 - `phil/content-templates` · 🧪 en incubation — Les gabarits d'un nouveau contenu
 - `phil/content-queries` · 🧪 en incubation — Des listes de contenus définies par une requête dans l'administration
@@ -953,7 +958,6 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - `phil/share-links` · 🧪 en incubation — Des liens privés nommés vers du contenu non publié, avec compteur de visites et révocation
 - `phil/share-links-bundle` · 🧪 en incubation — Les liens de partage dans Symfony : routes, aperçu en bac à sable, révocation
 - `phil/live-preview-bundle` · 🧪 en incubation — L'aperçu en direct sur plusieurs cibles et tailles d'appareil, remplacé sur place par Turbo
-- `phil/content-transfer-bundle` · 🧪 en incubation — Déplacer du contenu entre sites Symfony : des paquets tirés sans risque de l'API d'un autre site, gardés dans Doctrine jusqu'à leur import, et une table des correspondances qui met à jour au lieu de copier
 - `phil/curated-lists-bundle` · 🧪 en incubation — phil/curated-lists dans Symfony : les listes thématiques et leurs entrées gardées dans votre base par Doctrine DBAL, contributions ouvertes selon le niveau de confiance, effacées avec le compte
 
 </details>
@@ -972,7 +976,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Médias, documents et impression</b> — ✅ 28 · 🧪 6</summary>
+<summary><b>Médias, documents et impression</b> — ✅ 29 · 🧪 5</summary>
 
 - [`phil/media-bundle`](https://github.com/parler-haut-interagir-librement/media-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/media-bundle)) — Fichiers et images téléversés, décrits, versionnés et servis à des URL signées
 - [`phil/document-import`](https://github.com/parler-haut-interagir-librement/document-import) · ✅ publié ([Packagist](https://packagist.org/packages/phil/document-import)) — Documents de traitement de texte, Markdown et HTML convertis en UJO (Universal JSON Output), avec le relevé de ce qui n'a pas passé
@@ -990,6 +994,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/qr-code-bundle`](https://github.com/parler-haut-interagir-librement/qr-code-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/qr-code-bundle)) — Les codes QR dans Twig, les routes et les contenus typés (URL, vCard, Wi-Fi, iCalendar)
 - [`phil/gallery-bundle`](https://github.com/parler-haut-interagir-librement/gallery-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/gallery-bundle)) — Des galeries de photos par album et par événement
 - [`phil/video-bundle`](https://github.com/parler-haut-interagir-librement/video-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/video-bundle)) — Des vidéos hébergées ou liées, sous-titres et chapitres
+- [`phil/live-stream-bundle`](https://github.com/parler-haut-interagir-librement/live-stream-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/live-stream-bundle)) — La diffusion en direct annoncée, intégrée et archivée
 - [`phil/transcription`](https://github.com/parler-haut-interagir-librement/transcription) · ✅ publié ([Packagist](https://packagist.org/packages/phil/transcription)) — La transcription d'un audio ou d'une vidéo derrière un port
 - [`phil/avatar`](https://github.com/parler-haut-interagir-librement/avatar) · ✅ publié ([Packagist](https://packagist.org/packages/phil/avatar)) — Des avatars générés
 - [`phil/document-preview`](https://github.com/parler-haut-interagir-librement/document-preview) · ✅ publié ([Packagist](https://packagist.org/packages/phil/document-preview)) — L'aperçu d'un document
@@ -1003,7 +1008,6 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/braille-export-liblouis`](https://github.com/parler-haut-interagir-librement/braille-export-liblouis) · ✅ publié ([Packagist](https://packagist.org/packages/phil/braille-export-liblouis)) — L'adaptateur de l'export braille qui appelle liblouis
 - [`phil/slides`](https://github.com/parler-haut-interagir-librement/slides) · ✅ publié ([Packagist](https://packagist.org/packages/phil/slides)) — Des diapositives lues dans un document UJO, avec mode présentateur, notes, minuterie et export PDF
 - `phil/podcast-bundle` · 🧪 en incubation — Un balado : épisodes, flux Podcasting 2.0, chapitres, transcriptions
-- `phil/live-stream-bundle` · 🧪 en incubation — La diffusion en direct annoncée, intégrée et archivée
 - `phil/image-editor` · 🧪 en incubation — Un éditeur d'image : recadrage, rotation, filtres, annotations
 - `phil/demo-videos` · 🧪 en incubation — Les vidéos de démonstration d'un produit ou d'un paquet
 - `phil/music-bundle` · 🧪 en incubation — La musique d'un artiste ou d'un groupe : albums, pistes, ventes et écoute sans achat
@@ -1042,7 +1046,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Identité, accès et sécurité</b> — ✅ 30 · 🧪 2</summary>
+<summary><b>Identité, accès et sécurité</b> — ✅ 31 · 🧪 3</summary>
 
 - [`phil/user-secrets-bundle`](https://github.com/parler-haut-interagir-librement/user-secrets-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/user-secrets-bundle)) — Les clés que les gens prêtent à votre application, scellées et à eux seuls
 - [`phil/bot-detection-bundle`](https://github.com/parler-haut-interagir-librement/bot-detection-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/bot-detection-bundle)) — Distinguer un robot d'un humain dans le navigateur, sans CAPTCHA
@@ -1068,6 +1072,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/resource-permissions`](https://github.com/parler-haut-interagir-librement/resource-permissions) · ✅ publié ([Packagist](https://packagist.org/packages/phil/resource-permissions)) — Des permissions par ressource héritées le long d'un arbre, la plus précise l'emportant
 - [`phil/access-codes`](https://github.com/parler-haut-interagir-librement/access-codes) · ✅ publié ([Packagist](https://packagist.org/packages/phil/access-codes)) — Des codes à usage unique par lots nommés, avec page d'échange et codes stockés sous forme d'empreinte
 - [`phil/access-links`](https://github.com/parler-haut-interagir-librement/access-links) · ✅ publié ([Packagist](https://packagist.org/packages/phil/access-links)) — Les invitations par lien personnel : jeton, validité, rappels, réponse modifiable
+- [`phil/delegated-accounts`](https://github.com/parler-haut-interagir-librement/delegated-accounts) · ✅ publié ([Packagist](https://packagist.org/packages/phil/delegated-accounts)) — Un parent gère les comptes de ses enfants mineurs, avec des vérifications d'âge
 - [`phil/incident-mode-bundle`](https://github.com/parler-haut-interagir-librement/incident-mode-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/incident-mode-bundle)) — Suspendre les inscriptions, les invitations ou des formulaires pendant une attaque, avec un avis public honnête et une levée à la fin
 - [`phil/profile-secure-input`](https://github.com/parler-haut-interagir-librement/profile-secure-input) · ✅ publié ([Packagist](https://packagist.org/packages/phil/profile-secure-input)) — Un seul require pour les paquets qui gardent ce que les usagers envoient : adresses, requêtes sortantes, débit, pourriel et téléversements
 - [`phil/cors-bundle`](https://github.com/parler-haut-interagir-librement/cors-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/cors-bundle)) — Laisser les navigateurs appeler votre API depuis les origines permises : règles CORS par chemin, préflight répondu tôt, jamais de joker avec les identifiants
@@ -1075,12 +1080,13 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/webauthn-fixtures`](https://github.com/parler-haut-interagir-librement/webauthn-fixtures) · ✅ publié ([Packagist](https://packagist.org/packages/phil/webauthn-fixtures)) — Des authentificateurs logiciels et des écrivains CBOR pour tester le code des clés d'accès : clés ES256, RS256 et EdDSA, inscriptions, connexions et réponses altérées
 - [`phil/webauthn`](https://github.com/parler-haut-interagir-librement/webauthn) · ✅ publié ([Packagist](https://packagist.org/packages/phil/webauthn)) — La vérification des clés d'accès sans cadriciel WebAuthn : clés ES256, RS256 et EdDSA, CBOR borné, signatures et compteurs
 - `phil/fraud-signals` · 🧪 en incubation — Les signaux de fraude d'une commande ou d'une inscription
-- `phil/delegated-accounts` · 🧪 en incubation — Un parent gère les comptes de ses enfants mineurs, avec des vérifications d'âge
+- `phil/verification-marks-bundle` · 🧪 en incubation — Les marques de vérification dans Symfony : sites et domaines prouvés par HTTP sûr et DNS, revérifiés à l'horaire
+- `phil/fraud-signals-bundle` · 🧪 en incubation — phil/fraud-signals dans Symfony : les signaux et la politique en configuration, des compteurs partagés par les workers, les listes d'IP et de domaines de courriel téléchargées par une commande
 
 </details>
 
 <details>
-<summary><b>Vie privée, accessibilité et conformité</b> — ✅ 16 · 🧪 4</summary>
+<summary><b>Vie privée, accessibilité et conformité</b> — ✅ 18 · 🧪 2</summary>
 
 - [`phil/privacy-bundle`](https://github.com/parler-haut-interagir-librement/privacy-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/privacy-bundle)) — Déclarer les champs personnels, caviarder les journaux, répondre aux demandes d'accès et d'effacement (Loi 25, RGPD)
 - [`phil/analytics-bundle`](https://github.com/parler-haut-interagir-librement/analytics-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/analytics-bundle)) — Les visites comptées en agrégats quotidiens, jamais liées à une personne
@@ -1090,7 +1096,9 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/terms-bundle`](https://github.com/parler-haut-interagir-librement/terms-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/terms-bundle)) — Des conditions d'utilisation versionnées et leur acceptation
 - [`phil/accessibility-check`](https://github.com/parler-haut-interagir-librement/accessibility-check) · ✅ publié ([Packagist](https://packagist.org/packages/phil/accessibility-check)) — Le contrôle d'accessibilité à la publication : textes de remplacement, ordre des titres, contraste
 - [`phil/accessibility-statement`](https://github.com/parler-haut-interagir-librement/accessibility-statement) · ✅ publié ([Packagist](https://packagist.org/packages/phil/accessibility-statement)) — Des déclarations d'accessibilité versionnées : conformité déclarée, critères non atteints, solutions de rechange et contact
+- [`phil/accessibility-info`](https://github.com/parler-haut-interagir-librement/accessibility-info) · ✅ publié ([Packagist](https://packagist.org/packages/phil/accessibility-info)) — Les renseignements d'accessibilité d'un lieu ou d'un événement
 - [`phil/easy-read`](https://github.com/parler-haut-interagir-librement/easy-read) · ✅ publié ([Packagist](https://packagist.org/packages/phil/easy-read)) — La version en langage simplifié d'un contenu, et sa vérification
+- [`phil/heatmaps`](https://github.com/parler-haut-interagir-librement/heatmaps) · ✅ publié ([Packagist](https://packagist.org/packages/phil/heatmaps)) — Des cartes de chaleur agrégées, sans identifiant
 - [`phil/accessibility-statement-bundle`](https://github.com/parler-haut-interagir-librement/accessibility-statement-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/accessibility-statement-bundle)) — La page de déclaration d'accessibilité versionnée, en anglais et en français, avec un lien de pied de page
 - [`phil/legal-notices-bundle`](https://github.com/parler-haut-interagir-librement/legal-notices-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/legal-notices-bundle)) — Les pages d'avis légal et de politique de confidentialité, par langue, chaque version à sa propre adresse
 - [`phil/indexing-consent`](https://github.com/parler-haut-interagir-librement/indexing-consent) · ✅ publié ([Packagist](https://packagist.org/packages/phil/indexing-consent)) — La portée d'une fiche publique décidée par la personne qu'elle concerne : listée, non indexée ou non listée
@@ -1098,16 +1106,15 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/account-lifecycle`](https://github.com/parler-haut-interagir-librement/account-lifecycle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/account-lifecycle)) — Les comptes inactifs avertis, désactivés, puis supprimés ou anonymisés
 - [`phil/audit-viewer`](https://github.com/parler-haut-interagir-librement/audit-viewer) · ✅ publié ([Packagist](https://packagist.org/packages/phil/audit-viewer)) — Le journal d'audit de phil/audit-bundle, lu dans une administration EasyAdmin
 - [`phil/easy-read-bundle`](https://github.com/parler-haut-interagir-librement/easy-read-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/easy-read-bundle)) — phil/easy-read dans Symfony : des versions gardées dans Doctrine, des formulaires pour les écrire et les relire, et la version validée affichée à côté de sa source dans Twig
-- `phil/accessibility-info` · 🧪 en incubation — Les renseignements d'accessibilité d'un lieu ou d'un événement
 - `phil/age-gate` · 🧪 en incubation — La vérification d'âge déclarative d'un contenu ou d'une annonce
-- `phil/heatmaps` · 🧪 en incubation — Des cartes de chaleur agrégées, sans identifiant
 - `phil/age-gate-bundle` · 🧪 en incubation — Ouvrir un contenu selon son âge minimal dans Symfony : un formulaire neutre qui demande une tranche d'âge, la réponse gardée en session le temps de la visite, un voteur pour is_granted()
 
 </details>
 
 <details>
-<summary><b>Communauté</b> — ✅ 35 · 🧪 16</summary>
+<summary><b>Communauté</b> — ✅ 36 · 🧪 15</summary>
 
+- [`phil/chat-community`](https://github.com/parler-haut-interagir-librement/chat-community) · ✅ publié ([Packagist](https://packagist.org/packages/phil/chat-community)) — Relier une communauté à un service de clavardage : rôles liés, événements reproduits, annonces
 - [`phil/forum-bundle`](https://github.com/parler-haut-interagir-librement/forum-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/forum-bundle)) — Des forums par section, leur clavardage, le signalement et la modération par section
 - [`phil/moderation-bundle`](https://github.com/parler-haut-interagir-librement/moderation-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/moderation-bundle)) — Une seule file de signalements pour forums, commentaires, réactions, annonces et messages
 - [`phil/reactions-bundle`](https://github.com/parler-haut-interagir-librement/reactions-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/reactions-bundle)) — Les réactions à un contenu, une par membre, liste choisie par site
@@ -1129,9 +1136,9 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/listings`](https://github.com/parler-haut-interagir-librement/listings) · ✅ publié ([Packagist](https://packagist.org/packages/phil/listings)) — Le noyau des annonces : critères, expiration, réponses, modération
 - [`phil/matchmaking-bundle`](https://github.com/parler-haut-interagir-librement/matchmaking-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/matchmaking-bundle)) — Trouver des partenaires : critères, lieu approximatif ou en ligne, sécurité d'abord
 - [`phil/tasks-bundle`](https://github.com/parler-haut-interagir-librement/tasks-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/tasks-bundle)) — Des tâches et des tableaux kanban d'équipe
+- [`phil/collab-whiteboard`](https://github.com/parler-haut-interagir-librement/collab-whiteboard) · ✅ publié ([Packagist](https://packagist.org/packages/phil/collab-whiteboard)) — Un tableau blanc partagé en temps réel
 - [`phil/mind-map`](https://github.com/parler-haut-interagir-librement/mind-map) · ✅ publié ([Packagist](https://packagist.org/packages/phil/mind-map)) — Une carte mentale partagée
 - [`phil/secret-santa`](https://github.com/parler-haut-interagir-librement/secret-santa) · ✅ publié ([Packagist](https://packagist.org/packages/phil/secret-santa)) — L'échange de cadeaux tiré au sort
-- [`phil/expense-split`](https://github.com/parler-haut-interagir-librement/expense-split) · ✅ publié ([Packagist](https://packagist.org/packages/phil/expense-split)) — Le partage des dépenses d'un groupe
 - [`phil/spaces`](https://github.com/parler-haut-interagir-librement/spaces) · ✅ publié ([Packagist](https://packagist.org/packages/phil/spaces)) — Un registre des modules qu'active un groupe ou une organisation
 - [`phil/ranking`](https://github.com/parler-haut-interagir-librement/ranking) · ✅ publié ([Packagist](https://packagist.org/packages/phil/ranking)) — Les tris populaire, actif, controversé et meilleur, partagés par le forum, les idées et les questions
 - [`phil/reputation`](https://github.com/parler-haut-interagir-librement/reputation) · ✅ publié ([Packagist](https://packagist.org/packages/phil/reputation)) — La réputation issue des votes des pairs, avec un plafond quotidien et sans vote négatif
@@ -1146,7 +1153,6 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - `phil/classifieds-bundle` · 🧪 en incubation — Des petites annonces entre membres, sans paiement
 - `phil/job-board-bundle` · 🧪 en incubation — Les offres d'emploi et de contrat d'une communauté
 - `phil/roadmap-bundle` · 🧪 en incubation — Une feuille de route publique et ses votes
-- `phil/collab-whiteboard` · 🧪 en incubation — Un tableau blanc partagé en temps réel
 - `phil/family-tree` · 🧪 en incubation — Un arbre généalogique
 - `phil/ownership-transfer` · 🧪 en incubation — Transférer la propriété d'un contenu ou d'un groupe à un autre membre
 - `phil/membership-bundle` · 🧪 en incubation — L'adhésion à une organisation : cotisation, carte de membre, renouvellement
@@ -1207,7 +1213,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Événements, calendrier et réservation</b> — ✅ 22 · 🧪 15</summary>
+<summary><b>Événements, calendrier et réservation</b> — ✅ 23 · 🧪 14</summary>
 
 - [`phil/calendar-bundle`](https://github.com/parler-haut-interagir-librement/calendar-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/calendar-bundle)) — Des événements, répétés ou non, en mois, semaine, jour, liste ou affiches
 - [`phil/reservation`](https://github.com/parler-haut-interagir-librement/reservation) · ✅ publié ([Packagist](https://packagist.org/packages/phil/reservation)) — Le noyau de réservation : ressources, créneaux, règles, conflits et rappels
@@ -1221,6 +1227,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/meal-planning`](https://github.com/parler-haut-interagir-librement/meal-planning) · ✅ publié ([Packagist](https://packagist.org/packages/phil/meal-planning)) — Les repas d'un événement : menus, allergies, quantités
 - [`phil/event-weather`](https://github.com/parler-haut-interagir-librement/event-weather) · ✅ publié ([Packagist](https://packagist.org/packages/phil/event-weather)) — Les prévisions météo d'un événement en plein air
 - [`phil/participant-safety-info`](https://github.com/parler-haut-interagir-librement/participant-safety-info) · ✅ publié ([Packagist](https://packagist.org/packages/phil/participant-safety-info)) — Les renseignements de sécurité des participants, chiffrés, lus par les seuls responsables
+- [`phil/press-accreditation`](https://github.com/parler-haut-interagir-librement/press-accreditation) · ✅ publié ([Packagist](https://packagist.org/packages/phil/press-accreditation)) — L'accréditation des médias à un événement
 - [`phil/digital-signage`](https://github.com/parler-haut-interagir-librement/digital-signage) · ✅ publié ([Packagist](https://packagist.org/packages/phil/digital-signage)) — L'affichage dynamique : horaire et annonces sur des écrans
 - [`phil/virtual-queue`](https://github.com/parler-haut-interagir-librement/virtual-queue) · ✅ publié ([Packagist](https://packagist.org/packages/phil/virtual-queue)) — La file d'attente virtuelle d'un kiosque ou d'une activité
 - [`phil/qr-menu`](https://github.com/parler-haut-interagir-librement/qr-menu) · ✅ publié ([Packagist](https://packagist.org/packages/phil/qr-menu)) — Un menu consultable par code QR
@@ -1237,7 +1244,6 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - `phil/carpool-bundle` · 🧪 en incubation — Le covoiturage vers un événement
 - `phil/lodging-bundle` · 🧪 en incubation — L'hébergement d'un événement : chambres, lits, attributions
 - `phil/equipment-rental` · 🧪 en incubation — La location de matériel sur le noyau de réservation
-- `phil/press-accreditation` · 🧪 en incubation — L'accréditation des médias à un événement
 - `phil/lost-and-found` · 🧪 en incubation — Les objets perdus et trouvés d'un événement
 - `phil/schedule-app` · 🧪 en incubation — Le programme d'un événement en application installable hors ligne, avec horaire personnel
 - `phil/calendar-activitypub` · 🧪 en incubation — Les événements du calendrier fédérés par ActivityPub
@@ -1250,8 +1256,9 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Commerce</b> — ✅ 38 · 🧪 13</summary>
+<summary><b>Commerce</b> — ✅ 39 · 🧪 15</summary>
 
+- [`phil/expense-split`](https://github.com/parler-haut-interagir-librement/expense-split) · ✅ publié ([Packagist](https://packagist.org/packages/phil/expense-split)) — Le partage des dépenses d'un groupe
 - [`phil/money`](https://github.com/parler-haut-interagir-librement/money) · ✅ publié ([Packagist](https://packagist.org/packages/phil/money)) — Des montants en entiers exacts dans une devise connue, sans aucun nombre flottant
 - [`phil/money-bundle`](https://github.com/parler-haut-interagir-librement/money-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/money-bundle)) — L'argent dans les formulaires, la validation, Twig et Doctrine de Symfony, sans flottants
 - [`phil/tax`](https://github.com/parler-haut-interagir-librement/tax) · ✅ publié ([Packagist](https://packagist.org/packages/phil/tax)) — Plusieurs taxes sur une vente, détaillées au cent
@@ -1303,6 +1310,8 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - `phil/commerce-storefront-bundle` · 🧪 en incubation — Les pages d'une boutique prêtes à servir : liste et page des produits, panier, paiement et commandes du client
 - `phil/commerce-carrier-canada-post` · 🧪 en incubation — Les tarifs, étiquettes, remboursements, annulations et suivis de Postes Canada pour la logistique de la boutique
 - `phil/digital-downloads-bundle` · 🧪 en incubation — phil/digital-downloads dans Symfony : les achats accordés au paiement, retirés au remboursement
+- `phil/commerce-carrier-chit-chats` · 🧪 en incubation — Les tarifs, étiquettes et remboursements de Chit Chats pour la logistique de la boutique
+- `phil/commerce-carrier-shiptime` · 🧪 en incubation — Tarifs, étiquettes, cueillettes, douanes et suivi par ShipTime, avec n'importe lequel de ses transporteurs, pour la logistique de la boutique
 
 </details>
 
@@ -1357,10 +1366,9 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>Intégrations et IA</b> — ✅ 2 · 🧪 5</summary>
+<summary><b>Intégrations et IA</b> — ✅ 1 · 🧪 5</summary>
 
 - [`phil/ai-bundle`](https://github.com/parler-haut-interagir-librement/ai-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/ai-bundle)) — Des tâches de modèle de langue qui proposent sans imposer, comptées au jeton, sans rien retenir
-- [`phil/chat-community`](https://github.com/parler-haut-interagir-librement/chat-community) · ✅ publié ([Packagist](https://packagist.org/packages/phil/chat-community)) — Relier une communauté à un service de clavardage : rôles liés, événements reproduits, annonces
 - `phil/mcp-bundle` · 🧪 en incubation — Un serveur MCP sur Symfony AI, dans les droits de l'usager, audité
 - `phil/slack-interactions-bundle` · 🧪 en incubation — Les commandes et interactions Slack signées
 - `phil/notion` · 🧪 en incubation — Lire et écrire une base Notion, le texte converti en UJO (Universal JSON Output)
@@ -1370,7 +1378,7 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 </details>
 
 <details>
-<summary><b>UX et interface</b> — ✅ 11 · 🧪 6</summary>
+<summary><b>UX et interface</b> — ✅ 12 · 🧪 5</summary>
 
 - [`phil/ux-bundle`](https://github.com/parler-haut-interagir-librement/ux-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/ux-bundle)) — PHIL UX dans une application Symfony : le thème de formulaire PHIL UX sur chaque formulaire, et la feuille de style phil-ux dans AssetMapper
 - [`phil/ux-css`](https://github.com/parler-haut-interagir-librement/ux-css) · ✅ publié ([Packagist](https://packagist.org/packages/phil/ux-css)) — phil-ux, le cadre CSS : jetons OKLCH, thèmes clair et sombre, éléments sans classe, utilitaires de mise en page
@@ -1382,11 +1390,11 @@ quotidiens** de deux à quatre paquets, les dépendances d'abord.
 - [`phil/data-table-bundle`](https://github.com/parler-haut-interagir-librement/data-table-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/data-table-bundle)) — Des tableaux en Live Component : tri, filtres, édition en ligne, empilés sur mobile
 - [`phil/forms-autosave`](https://github.com/parler-haut-interagir-librement/forms-autosave) · ✅ publié ([Packagist](https://packagist.org/packages/phil/forms-autosave)) — La saisie d'un formulaire gardée en cours de route
 - [`phil/pwa-bundle`](https://github.com/parler-haut-interagir-librement/pwa-bundle) · ✅ publié ([Packagist](https://packagist.org/packages/phil/pwa-bundle)) — Des sites installables et lisibles hors ligne, sans Workbox : manifeste, service worker, page hors ligne
+- [`phil/landing-pages`](https://github.com/parler-haut-interagir-librement/landing-pages) · ✅ publié ([Packagist](https://packagist.org/packages/phil/landing-pages)) — Des pages d'atterrissage composées par l'administration
 - [`phil/announcement-bar`](https://github.com/parler-haut-interagir-librement/announcement-bar) · ✅ publié ([Packagist](https://packagist.org/packages/phil/announcement-bar)) — Le bandeau d'annonce d'un site
 - `phil/forms-signature` · 🧪 en incubation — Un champ de signature manuscrite ou électronique
 - `phil/theme-builder` · 🧪 en incubation — Composer un thème à partir des jetons PHIL UX
 - `phil/page-builder` · 🧪 en incubation — Des pages composées de blocs, sans code
-- `phil/landing-pages` · 🧪 en incubation — Des pages d'atterrissage composées par l'administration
 - `phil/menu-builder-ui` · 🧪 en incubation — L'édition des menus à la souris
 - `phil/ux-translate` · 🧪 en incubation — L'API Translator du navigateur en Stimulus et en Twig, à la demande, jamais envoyée à un service
 
